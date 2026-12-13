@@ -1,12 +1,14 @@
 # Hi, I'm Semih 👋
 
+![GitHub Snake](https://github.com/Simit6155/Simit6155/blob/output/github-snake-dark.svg)
+
 I'm a student from Germany with a strong interest in
 cybersecurity, Linux and programming.
 
 ## Cybersecurity
 - Hack The Box & TryHackMe
 - CTF competitions – Team Cyb3r_Ph4nt0ms
-- Malware analysis and development in test environments
+- Malware analysis and developing all kinds of malware
 - Network security and virtual labs
 
 ## Programming
@@ -26,8 +28,6 @@ cybersecurity, Linux and programming.
 - Favorite chips: ESP32 (s3, c3, WROOM) & Raspberry Pis
 
 ## Operating Systems
-- Arch Linux
-- Parrot OS
 - Experience with Arch- and Debian-based distributions
 
 ## Profiles
@@ -38,7 +38,6 @@ cybersecurity, Linux and programming.
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/redsimit)
 
-![GitHub Snake](https://github.com/Simit6155/Simit6155/blob/output/github-snake-dark.svg)
 
 ---
 
